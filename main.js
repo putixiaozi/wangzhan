@@ -1,55 +1,104 @@
 (function () {
   const siteContent = {
+    heroBadges: [
+      "科研演示友好",
+      "多策略比较",
+      "结构对照内置",
+      "结果可导出"
+    ],
     heroStats: [
       {
-        title: "模型框架",
-        detail: "SIR + 复杂网络 + 干预策略"
+        title: "5 种",
+        detail: "免疫策略可直接横向比较"
       },
       {
-        title: "分析重点",
-        detail: "传播规模、关键节点、结构原因"
+        title: "6 类",
+        detail: "输出成果适合论文与汇报"
       },
       {
-        title: "交付形式",
-        detail: "图表、报告、Excel、网页说明书"
+        title: "1 套",
+        detail: "从导入到结论的完整工作流"
+      }
+    ],
+    heroPanels: [
+      {
+        title: "Data Intake",
+        body: "CSV / XLS / XLSX 边表导入，降低前期数据整理门槛。"
+      },
+      {
+        title: "Strategy Lab",
+        body: "随机、度、介数、K-Shell 与手动免疫一键对比。"
+      },
+      {
+        title: "Output Pack",
+        body: "图表、热力图、快照、Excel 与报告统一导出。"
       }
     ],
     tags: [
-      "支持 CSV / XLS / XLSX",
-      "自动提取最大连通分量",
-      "支持随机与中心性免疫",
-      "支持零模型与敏感性分析"
+      "从边表到结果的一条龙流程",
+      "默认包含网络结构解释能力",
+      "更适合做产品展示和课程演示",
+      "产品首页与文档中心分离"
     ],
-    capabilities: [
+    highlights: [
       {
-        label: "Network Input",
-        title: "多格式网络数据导入",
-        body: "支持 `.csv`、`.xls`、`.xlsx` 边表文件，可选读取权重列，并自动构建无向网络。对 Excel 数据可优先读取 `edges` 工作表，降低数据整理成本。"
+        label: "All-In-One Workflow",
+        title: "把复杂网络传播分析，收敛成一套能直接拿来展示的软件流程。",
+        body: "官网首先要回答的是“为什么它像一个产品”。这款软件不要求用户在多个脚本、表格和图表之间跳转，而是把数据导入、传播仿真、策略比较、结构解释和结果导出统一在同一套叙事里。",
+        bullets: [
+          "更适合课堂演示、答辩汇报和项目展示",
+          "比只展示代码或单篇文章更容易建立产品感"
+        ]
       },
       {
-        label: "Preprocess",
-        title: "网络预处理与结构计算",
-        body: "在仿真前完成最大连通分量提取、边权标准化、节点度与中心性计算，为传播模拟、免疫策略和结构分析提供统一底座。"
+        label: "Built For Comparison",
+        title: "重点不是跑一次模型，而是系统比较不同干预与结构条件下的差异。",
+        body: "真正有产品价值的地方，在于你可以把策略、参数和结构放进同一个实验框架里比较，从而更快回答“哪种方案更有效”。",
+        bullets: [
+          "同一参数组下比较五类免疫策略",
+          "参数扫描与零模型结果直接进入解释链条"
+        ]
       },
       {
-        label: "Simulation",
-        title: "参数化 SIR 传播仿真",
-        body: "支持传播率 β、恢复率 μ、模拟步数、初始感染节点数和免疫比例等参数设置，记录每一步 S、I、R 状态变化，形成完整传播轨迹。"
+        label: "Presentation Ready",
+        title: "输出结果天然面向汇报，而不只是面向程序运行。",
+        body: "SIR 曲线、策略对比图、网络快照、敏感性热力图和文本报告组成完整成果包，让这个项目看起来更像正式软件，而不是研究草稿。",
+        bullets: [
+          "适合写论文、做课程报告和项目答辩",
+          "适合对外演示“软件能交付什么”"
+        ]
+      }
+    ],
+    modules: [
+      {
+        label: "Data Layer",
+        title: "网络数据导入",
+        body: "支持 `.csv`、`.xls`、`.xlsx` 边表文件，可选读取权重列，并自动构建无向网络。"
       },
       {
-        label: "Intervention",
-        title: "多种免疫策略比较",
-        body: "提供随机免疫、度中心性免疫、介数中心性免疫、K-Shell 核心免疫和手动免疫，用于比较不同资源投放方案的抑制效果。"
+        label: "Prep Engine",
+        title: "网络预处理",
+        body: "自动提取最大连通分量、标准化边权，并计算度、介数与核心层级等结构指标。"
       },
       {
-        label: "Structure",
-        title: "零模型与网络结构分析",
-        body: "通过随机重连零模型、小世界特性和无标度特性分析，判断传播结果究竟来自网络结构本身，还是来自随机因素。"
+        label: "Simulation Core",
+        title: "参数化 SIR 仿真",
+        body: "支持传播率 β、恢复率 μ、模拟步数、初始感染节点数和免疫比例，记录完整传播轨迹。"
       },
       {
-        label: "Output",
-        title: "科研级结果导出",
-        body: "输出 SIR 曲线、感染对比图、网络快照、敏感性热力图、文本报告与 Excel 表格，便于论文写作、项目申报和课堂展示。"
+        label: "Intervention Lab",
+        title: "免疫策略比较",
+        body: "内置随机、度中心性、介数中心性、K-Shell 核心免疫和手动免疫五类策略。"
+      },
+      {
+        label: "Structure Analysis",
+        title: "零模型与结构判断",
+        body: "通过零模型对照、小世界与无标度分析，解释传播结果受哪些结构因素影响。"
+      },
+      {
+        label: "Output Studio",
+        title: "图表与报告导出",
+        body: "输出 SIR 曲线、感染对比图、网络快照、敏感性热力图、文本报告与 Excel 结果表。"
       }
     ],
     workflow: [
@@ -79,39 +128,39 @@
         body: "生成图表、报告和结构分析结果，用于解释传播规模、爆发速度与关键节点作用。"
       }
     ],
-    metrics: [
+    outputs: [
       {
-        label: "Peak",
-        title: "感染峰值",
-        body: "表示传播过程中任一时刻的最大感染人数，用于衡量系统最高负载压力。"
+        label: "Visual Output",
+        title: "SIR 时间演化曲线",
+        body: "展示 S、I、R 三类节点随时间的变化，用于解释传播是否爆发、何时达峰。"
       },
       {
-        label: "Final Size",
-        title: "最终感染规模",
-        body: "对应仿真结束时经历过感染的节点总量，用于判断整体传播范围。"
+        label: "Strategy Compare",
+        title: "不同策略对比图",
+        body: "把随机免疫与中心性策略放到同一视图里，更适合向非技术读者快速讲清差异。"
       },
       {
-        label: "Attack Rate",
-        title: "攻击率",
-        body: "用最终感染比例衡量传播广度，便于不同规模网络间做横向对比。"
+        label: "Snapshot",
+        title: "网络传播快照",
+        body: "在关键时间点保存网络状态图，让传播路径和节点状态变化真正可视化。"
       },
       {
-        label: "Time",
-        title: "达峰时间与持续时间",
-        body: "一项衡量爆发速度，一项衡量系统受影响时长，适合区分“快爆发”和“长尾型”传播。"
+        label: "Sensitivity",
+        title: "参数热力图与扫描结果",
+        body: "用于展示参数变化带来的临界区域和相变边界，适合论文和答辩展示。"
       },
       {
-        label: "AUC",
-        title: "感染曲线面积",
-        body: "不仅看感染峰值有多高，也看高感染状态持续多久，是总体传播负担的重要指标。"
+        label: "Report Pack",
+        title: "文本报告与 Excel 记录",
+        body: "自动沉淀参数、策略组合与关键指标，方便归档、复现实验和对外分发。"
       },
       {
-        label: "R0",
-        title: "理论传播潜力",
-        body: "结合 β、μ 与网络度分布估计理论爆发能力，用于解释为什么某个网络更容易形成连锁传播。"
+        label: "Structural Evidence",
+        title: "零模型结构对照",
+        body: "帮助解释传播结果究竟来自参数设定，还是来自网络结构本身。"
       }
     ],
-    scenarios: [
+    solutions: [
       {
         label: "Public Health",
         title: "公共卫生传播分析",
@@ -355,12 +404,15 @@
   const qsa = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 
   function renderHome() {
+    fillGrid("#hero-badges", siteContent.heroBadges, renderHeroBadge);
     fillGrid("#hero-stats", siteContent.heroStats, renderStatCard);
+    fillGrid("#hero-panels", siteContent.heroPanels, renderHeroPanel);
     fillGrid("#tag-row", siteContent.tags, renderTag);
-    fillGrid("#capability-grid", siteContent.capabilities, renderCard);
+    fillGrid("#highlight-grid", siteContent.highlights, renderShowcaseCard);
+    fillGrid("#module-grid", siteContent.modules, renderCard);
     fillGrid("#workflow-list", siteContent.workflow, renderTimelineItem);
-    fillGrid("#metric-grid", siteContent.metrics, renderCard);
-    fillGrid("#scenario-grid", siteContent.scenarios, renderCard);
+    fillGrid("#output-grid", siteContent.outputs, renderCard);
+    fillGrid("#solution-grid", siteContent.solutions, renderCard);
     fillGrid("#resource-grid", siteContent.resources, renderResourceCard);
   }
 
@@ -437,6 +489,10 @@
     initActiveToc();
   }
 
+  function renderHeroBadge(item, index) {
+    return `<span class="hero-badge reveal" style="--delay: ${index * 50}ms">${item}</span>`;
+  }
+
   function renderStatCard(item, index) {
     return `
       <div class="stat-card reveal" style="--delay: ${index * 70}ms">
@@ -446,8 +502,30 @@
     `;
   }
 
+  function renderHeroPanel(item, index) {
+    return `
+      <div class="hero-panel reveal" style="--delay: ${index * 70}ms">
+        <strong>${item.title}</strong>
+        <p>${item.body}</p>
+      </div>
+    `;
+  }
+
   function renderTag(item, index) {
     return `<div class="tag-pill reveal" style="--delay: ${index * 60}ms">${item}</div>`;
+  }
+
+  function renderShowcaseCard(item, index) {
+    return `
+      <article class="showcase-card showcase-card--${index} reveal" style="--delay: ${index * 80}ms">
+        <span class="card__label">${item.label}</span>
+        <h3>${item.title}</h3>
+        <p>${item.body}</p>
+        <ul class="showcase-card__list">
+          ${item.bullets.map((bullet) => `<li>${bullet}</li>`).join("")}
+        </ul>
+      </article>
+    `;
   }
 
   function renderCard(item, index) {
@@ -466,6 +544,7 @@
         <span class="card__label">${item.label}</span>
         <h3>${item.title}</h3>
         <p>${item.body}</p>
+        <span class="resource-card__foot">打开资源</span>
       </a>
     `;
   }
