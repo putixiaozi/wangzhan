@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIR 网络传播仿真软件说明书</title>
+    <meta
+      name="description"
+      content="SIR 网络传播仿真软件完整说明书：理论基础、免疫策略、输出指标、操作流程、应用场景与模型边界。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body data-page="article">
+    <div class="reading-progress" aria-hidden="true">
+      <span id="reading-progress-bar"></span>
+    </div>
+    <div class="site-noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="shell site-header__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark">πx</span>
+          <span class="brand__text">putixiaozi / Network Science</span>
+        </a>
+        <nav class="top-nav" aria-label="文章导航">
+          <a href="index.html">首页</a>
+          <a href="#article-toc">目录</a>
+          <a href="SIR(传染病模型)%20网络传播仿真软件-formatted.html">导出版 HTML</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="article-page">
+      <section class="article-hero shell">
+        <div class="article-hero__copy panel">
+          <p class="eyebrow" id="article-kicker"></p>
+          <h1 id="article-title"></h1>
+          <p class="article-hero__summary" id="article-summary"></p>
+          <div class="article-meta" id="article-meta"></div>
+          <div class="quick-grid">
+            <div class="quick-card panel">
+              <p class="quick-card__label">文档用途</p>
+              <ul id="quick-points"></ul>
+            </div>
+            <div class="quick-card panel">
+              <p class="quick-card__label">一句话判断</p>
+              <p>
+                这不是一个只“画曲线”的小工具，而是一套把网络结构、传播机制和干预策略放到同一框架里比较的分析界面。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="article-layout shell">
+        <aside class="article-sidebar">
+          <div class="toc-card panel" id="article-toc">
+            <p class="quick-card__label">目录</p>
+            <nav class="toc-nav" id="toc-nav" aria-label="文章目录"></nav>
+          </div>
+          <div class="sidebar-facts" id="sidebar-facts" aria-live="polite"></div>
+        </aside>
+
+        <article class="article-content" id="article-content">
+          <section class="panel source-panel">
+            <p class="quick-card__label">文档说明</p>
+            <p>
+              当前页面是面向网页阅读整理过的说明书版本；仓库中同时保留了
+              <a href="SIR(传染病模型)%20网络传播仿真软件.md">Markdown 源文档</a> 和
+              <a href="SIR(传染病模型)%20网络传播仿真软件-formatted.html">导出版 HTML</a>，便于继续修改和分发。
+            </p>
+          </section>
+          <div id="article-sections" aria-live="polite"></div>
+          <section class="panel caveat-panel">
+            <p class="quick-card__label">使用提醒</p>
+            <ul id="caveat-list"></ul>
+          </section>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__inner">
+        <p>SIR 网络传播仿真软件完整说明书</p>
+        <p>© <span data-year></span> putixiaozi</p>
+      </div>
+    </footer>
+  </body>
+</html>

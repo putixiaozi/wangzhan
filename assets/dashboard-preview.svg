@@ -1,0 +1,59 @@
+<svg width="960" height="620" viewBox="0 0 960 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="620" rx="36" fill="#F6FAF9"/>
+  <rect x="34" y="34" width="892" height="552" rx="28" fill="#FFFFFF" stroke="#D7E3E0"/>
+  <rect x="74" y="76" width="246" height="160" rx="20" fill="#F2F7F6" stroke="#D7E3E0"/>
+  <text x="102" y="118" fill="#0C1F26" font-family="Arial, sans-serif" font-size="24" font-weight="700">核心输出</text>
+  <text x="102" y="154" fill="#53616B" font-family="Arial, sans-serif" font-size="18">Peak Infected · Attack Rate · AUC</text>
+  <rect x="102" y="178" width="184" height="14" rx="7" fill="#E3ECE9"/>
+  <rect x="102" y="178" width="112" height="14" rx="7" fill="#0F8E9C"/>
+  <rect x="102" y="204" width="184" height="14" rx="7" fill="#E3ECE9"/>
+  <rect x="102" y="204" width="150" height="14" rx="7" fill="#D96E45"/>
+  <rect x="102" y="230" width="184" height="14" rx="7" fill="#E3ECE9"/>
+  <rect x="102" y="230" width="88" height="14" rx="7" fill="#0A4B58"/>
+  <rect x="354" y="76" width="532" height="240" rx="20" fill="#F2F7F6" stroke="#D7E3E0"/>
+  <text x="386" y="118" fill="#0C1F26" font-family="Arial, sans-serif" font-size="24" font-weight="700">SIR 曲线与策略对比</text>
+  <path d="M402 258C468 250 496 232 548 204C604 172 654 140 718 148C770 154 798 190 842 234" stroke="#0F8E9C" stroke-width="8" stroke-linecap="round"/>
+  <path d="M402 242C456 220 500 170 556 158C620 144 664 204 720 226C772 248 804 234 842 178" stroke="#D96E45" stroke-width="8" stroke-linecap="round"/>
+  <path d="M402 266C474 268 524 276 574 286C644 300 720 292 842 284" stroke="#95A3AC" stroke-width="8" stroke-linecap="round"/>
+  <line x1="404" y1="274" x2="844" y2="274" stroke="#CBD8D5" stroke-width="3"/>
+  <line x1="404" y1="274" x2="404" y2="148" stroke="#CBD8D5" stroke-width="3"/>
+  <rect x="74" y="272" width="390" height="270" rx="20" fill="#F2F7F6" stroke="#D7E3E0"/>
+  <text x="106" y="314" fill="#0C1F26" font-family="Arial, sans-serif" font-size="24" font-weight="700">网络快照</text>
+  <g opacity="0.45" stroke="#8FB4BC" stroke-width="3">
+    <path d="M134 382L214 344L290 390L366 348"/>
+    <path d="M154 470L238 504L310 454L388 486"/>
+    <path d="M214 344L238 504"/>
+    <path d="M290 390L310 454"/>
+    <path d="M366 348L388 486"/>
+  </g>
+  <circle cx="134" cy="382" r="16" fill="#95A3AC"/>
+  <circle cx="214" cy="344" r="16" fill="#D96E45"/>
+  <circle cx="290" cy="390" r="16" fill="#D96E45"/>
+  <circle cx="366" cy="348" r="16" fill="#0F8E9C"/>
+  <circle cx="154" cy="470" r="16" fill="#95A3AC"/>
+  <circle cx="238" cy="504" r="16" fill="#0F8E9C"/>
+  <circle cx="310" cy="454" r="16" fill="#D96E45"/>
+  <circle cx="388" cy="486" r="16" fill="#95A3AC"/>
+  <rect x="500" y="350" width="386" height="192" rx="20" fill="#F2F7F6" stroke="#D7E3E0"/>
+  <text x="532" y="392" fill="#0C1F26" font-family="Arial, sans-serif" font-size="24" font-weight="700">二维敏感性热力图</text>
+  <g transform="translate(534 420)">
+    <rect width="42" height="42" fill="#EAF4F2"/>
+    <rect x="42" width="42" height="42" fill="#D8ECE8"/>
+    <rect x="84" width="42" height="42" fill="#BFE1DB"/>
+    <rect x="126" width="42" height="42" fill="#98CAC3"/>
+    <rect x="168" width="42" height="42" fill="#6AAEAF"/>
+    <rect x="210" width="42" height="42" fill="#3E9097"/>
+    <rect y="42" width="42" height="42" fill="#F3E4DC"/>
+    <rect x="42" y="42" width="42" height="42" fill="#F0D0C0"/>
+    <rect x="84" y="42" width="42" height="42" fill="#E8B399"/>
+    <rect x="126" y="42" width="42" height="42" fill="#DD9472"/>
+    <rect x="168" y="42" width="42" height="42" fill="#D5754E"/>
+    <rect x="210" y="42" width="42" height="42" fill="#C95A34"/>
+    <rect y="84" width="42" height="42" fill="#F7F8F8"/>
+    <rect x="42" y="84" width="42" height="42" fill="#E6EDED"/>
+    <rect x="84" y="84" width="42" height="42" fill="#D4DCDC"/>
+    <rect x="126" y="84" width="42" height="42" fill="#BCC7C8"/>
+    <rect x="168" y="84" width="42" height="42" fill="#99A6A8"/>
+    <rect x="210" y="84" width="42" height="42" fill="#778588"/>
+  </g>
+</svg>

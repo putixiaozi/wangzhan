@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>putixiaozi | SIR 网络传播仿真软件</title>
+    <meta
+      name="description"
+      content="SIR 网络传播仿真软件个人网页：面向复杂网络中的疾病、谣言、信息与风险扩散分析，支持免疫策略比较、零模型对照和敏感性分析。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body data-page="home">
+    <div class="site-noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="shell site-header__inner">
+        <a class="brand" href="index.html">
+          <span class="brand__mark">πx</span>
+          <span class="brand__text">putixiaozi / Network Science</span>
+        </a>
+        <nav class="top-nav" aria-label="主导航">
+          <a href="#capabilities">核心功能</a>
+          <a href="#workflow">分析流程</a>
+          <a href="article.html">完整说明书</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero shell">
+        <div class="hero__copy">
+          <p class="eyebrow">Research Tool / GitHub Pages</p>
+          <h1>SIR 网络传播仿真软件</h1>
+          <p class="hero__lead">
+            一个面向复杂网络传播研究的可视化分析工具。它将
+            <strong>SIR 传播动力学</strong>、<strong>免疫策略比较</strong>、<strong>零模型对照</strong> 和
+            <strong>敏感性分析</strong> 放进同一条工作流里，适合科研、教学和决策演示。
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="article.html">阅读完整说明书</a>
+            <a class="button button--ghost" href="SIR(传染病模型)%20网络传播仿真软件-formatted.html">查看导出版 HTML</a>
+          </div>
+          <div class="hero__stats" id="hero-stats" aria-live="polite"></div>
+        </div>
+
+        <figure class="hero__visual panel">
+          <img src="assets/hero-network.svg" alt="SIR 网络传播示意图" />
+          <figcaption>
+            传播过程不只由参数决定，也由网络拓扑、关键节点和干预策略共同决定。
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading">
+          <p class="eyebrow">为什么做这个工具</p>
+          <h2>把“网络是什么样”和“传播会怎么走”放进同一个分析界面。</h2>
+        </div>
+        <div class="summary-panel panel">
+          <p>
+            现实中的传播很少发生在均匀人群里，而是发生在真实连接网络上。这个软件的价值，不只是“跑一遍 SIR”，而是帮助用户回答更实际的问题：
+            <strong>传播会不会爆发、哪里是关键节点、什么干预更有效、结论对参数变化稳不稳</strong>。
+          </p>
+          <div class="tag-row" id="tag-row" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section shell" id="capabilities">
+        <div class="section-heading">
+          <p class="eyebrow">核心功能</p>
+          <h2>从网络导入、传播仿真到科研图表输出，一页看全。</h2>
+        </div>
+        <div class="card-grid card-grid--three" id="capability-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section shell feature-band">
+        <div class="feature-band__copy">
+          <p class="eyebrow">结果表达</p>
+          <h2>不是只给一张曲线，而是给一套能解释结果的证据链。</h2>
+          <p>
+            软件输出不仅包括感染峰值、最终感染规模和攻击率，还包括时间演化曲线、策略对比图、网络快照、敏感性热力图和零模型结构对照，方便做论文、汇报或课堂演示。
+          </p>
+        </div>
+        <figure class="feature-band__visual panel">
+          <img src="assets/dashboard-preview.svg" alt="SIR 仿真分析仪表盘示意图" />
+        </figure>
+      </section>
+
+      <section class="section shell" id="workflow">
+        <div class="section-heading">
+          <p class="eyebrow">分析流程</p>
+          <h2>五步工作流，把原始边表变成可解释的传播结果。</h2>
+        </div>
+        <div class="timeline" id="workflow-list" aria-live="polite"></div>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading">
+          <p class="eyebrow">输出指标</p>
+          <h2>既看传播规模，也看爆发速度、持续时间和结构原因。</h2>
+        </div>
+        <div class="card-grid card-grid--three" id="metric-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading">
+          <p class="eyebrow">应用场景</p>
+          <h2>同一套建模方法，可以服务科研、教学，也可以服务行业分析。</h2>
+        </div>
+        <div class="card-grid card-grid--three" id="scenario-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading">
+          <p class="eyebrow">资源与下载</p>
+          <h2>网页适合展示，文档适合保存，两种入口都保留。</h2>
+        </div>
+        <div class="card-grid card-grid--three" id="resource-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section shell">
+        <div class="cta panel">
+          <div>
+            <p class="eyebrow">下一步</p>
+            <h2>如果你要把它发给老师、同学、客户或评审，这个站点已经可以直接作为展示入口。</h2>
+          </div>
+          <div class="hero__actions">
+            <a class="button button--primary" href="article.html">看完整说明书</a>
+            <a class="button button--ghost" href="SIR(传染病模型)%20网络传播仿真软件.md">打开 Markdown 源文档</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__inner">
+        <p>SIR 网络传播仿真软件 · 个人网页 / GitHub Pages</p>
+        <p>© <span data-year></span> putixiaozi</p>
+      </div>
+    </footer>
+  </body>
+</html>
